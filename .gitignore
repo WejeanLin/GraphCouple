@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.egg-info/
+build/
+dist/
+.cache/
+runs/
+private-inputs/
+*.npy
+*.npz
+*.pt
+*.safetensors
+/paper/
+/data/results/resources.csv

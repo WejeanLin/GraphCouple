@@ -1,0 +1,653 @@
+[
+  {
+    "id": "S01",
+    "name": "Apple MobileCLIP2-S0 OpenCLIP",
+    "group": "small",
+    "loaded_parameters": 74835073,
+    "checkpoint_key": "MOBILE_S0",
+    "revision": "095906d28bf54d7584dc411e8ffe448f34289e05",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S02",
+    "name": "Apple MobileCLIP2-S2 OpenCLIP",
+    "group": "small",
+    "loaded_parameters": 99243329,
+    "checkpoint_key": "MOBILE_S2",
+    "revision": "ac6b37c8fc40b62b623d09ed228a6f0c9bc29fe6",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S05",
+    "name": "OpenAI CLIP ViT-B/16",
+    "group": "small",
+    "loaded_parameters": 149620737,
+    "checkpoint_key": "openai-clip-b16",
+    "revision": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "recipe": "lc",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S06",
+    "name": "OpenCLIP ViT-B/16 LAION2B",
+    "group": "small",
+    "loaded_parameters": 149620737,
+    "checkpoint_key": "OpenCLIP-ViT-B16-LAION2B",
+    "revision": "7288da5a0d6f0b51c4a2b27c624837a9236d0112",
+    "recipe": "vt",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S07",
+    "name": "Chinese-CLIP ViT-B/16",
+    "group": "small",
+    "loaded_parameters": 188262913,
+    "checkpoint_key": "chinese-clip-b16",
+    "revision": "36e679e65c2a2fead755ae21162091293ad37834",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S08",
+    "name": "FG-CLIP2 Base",
+    "group": "small",
+    "loaded_parameters": 383803394,
+    "checkpoint_key": "FG_BASE",
+    "revision": "430fbc8a912c86fd4de601381b6245a0edab22f0",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S09",
+    "name": "EmbeddingGemma 2 历史图文配置",
+    "group": "small",
+    "loaded_parameters": 438760448,
+    "checkpoint_key": "embeddinggemma-2",
+    "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "peft": "0.21.2",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "sentence-transformers": "6.1.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.19.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S10",
+    "name": "SigLIP 2 Base Patch16-256",
+    "group": "small",
+    "loaded_parameters": 375234050,
+    "checkpoint_key": "SIGLIP2",
+    "revision": "3f9f96cb90da5dbc758b01813f2f6f1aee24c1ab",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S11",
+    "name": "SigLIP 2 Base NaFlex",
+    "group": "small",
+    "loaded_parameters": 375234050,
+    "checkpoint_key": "SIGLIP2_NAFLEX",
+    "revision": "b53b807d3a2d5e2b3911292f2d69e5341cdc064c",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S12",
+    "name": "MetaCLIP 2 S16 Worldwide",
+    "group": "small",
+    "loaded_parameters": 389510401,
+    "checkpoint_key": "METACLIP2_S16",
+    "revision": "f47f7841f6a91cc5676729a3d125519393d87d1e",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S13",
+    "name": "Meta PE-Core-B16-224",
+    "group": "small",
+    "loaded_parameters": 447659521,
+    "checkpoint_key": "meta-pe-b16",
+    "revision": "a16450b46fef32363459920c2685a1b4ef13dcd9",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S14",
+    "name": "Meta PE-Core-L14-336",
+    "group": "small",
+    "loaded_parameters": 671137793,
+    "checkpoint_key": "meta-pe-l14",
+    "revision": "bafb0f76541d399057e980a25947f67acec76575",
+    "recipe": "en",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S15",
+    "name": "Jina CLIP v2",
+    "group": "small",
+    "loaded_parameters": 865278477,
+    "checkpoint_key": "JINA_CLIP2",
+    "revision": "e10d47f5691d0454a0fb5d13f46f2199b74cb436",
+    "recipe": "en",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S16",
+    "name": "FG-CLIP2 Large",
+    "group": "small",
+    "loaded_parameters": 896622594,
+    "checkpoint_key": "FG_LARGE",
+    "revision": "4d1d5dc35c716902f07c172dbfc23b82a7bc6bf3",
+    "recipe": "su",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S17",
+    "name": "Jina Embeddings v5 Omni Nano（含原生检索适配器）",
+    "group": "small",
+    "loaded_parameters": 1000631808,
+    "checkpoint_key": "jina-omni-nano",
+    "revision": "009e0d09a98a82227526e8c5aa7b0aa282e36163",
+    "recipe": "en",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "peft": "0.21.2",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "sentence-transformers": "6.1.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.19.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S18",
+    "name": "SigLIP 2 So400m Patch14-384",
+    "group": "small",
+    "loaded_parameters": 1136008498,
+    "checkpoint_key": "SIG_SO",
+    "revision": "e8e487298228002f3d8a82e0cd5c8ea9c567f57f",
+    "recipe": "su",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S19",
+    "name": "Jina Embeddings v5 Omni Small（含原生检索适配器）",
+    "group": "small",
+    "loaded_parameters": 1654318080,
+    "checkpoint_key": "jina-omni-small",
+    "revision": "5c54692f22e186fc12ea38a9193e3ff9e1cda2a3",
+    "recipe": "near",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "peft": "0.21.2",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "sentence-transformers": "6.1.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.19.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "S20",
+    "name": "NVIDIA Llama Nemotron Embed VL 1B v2",
+    "group": "small",
+    "loaded_parameters": 1678252480,
+    "checkpoint_key": "nvidia-embed-vl-1b-v2",
+    "revision": "582e3bf72aee355e3c59ed89de53543c5b0657ee",
+    "recipe": "doc",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "peft": "0.21.2",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "sentence-transformers": "6.1.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.19.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "B01",
+    "name": "Qwen3-VL-Embedding-2B",
+    "group": "large",
+    "loaded_parameters": 2127532032,
+    "checkpoint_key": "QWEN_VL",
+    "revision": "9f2f7e710d6d81056aa5c0a4f04764fec6bb7bda",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "B02",
+    "name": "WeMM-Embedding-2B",
+    "group": "large",
+    "loaded_parameters": 2720809792,
+    "checkpoint_key": "WEMM",
+    "revision": "bbd6cd4bf52cfc6716f752a2df80b2706720bd95",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.bfloat16"
+    ]
+  },
+  {
+    "id": "B03",
+    "name": "Ovis-VL-Embedding-2B",
+    "group": "large",
+    "loaded_parameters": 2213241664,
+    "checkpoint_key": "OVIS",
+    "revision": "ed955cc01f2d979202080f2ef2025a2a19c50b7e",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "B04",
+    "name": "GME-Qwen2-VL-2B-Instruct",
+    "group": "large",
+    "loaded_parameters": 2208985600,
+    "checkpoint_key": "GME_2B",
+    "revision": "9cfa6413f704a7c1cf5064d240748e10c876b286",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "4.51.3"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "B05",
+    "name": "VLM2Vec-V2.0（指定Qwen2-VL-2B底座＋DoRA）",
+    "group": "large",
+    "loaded_parameters": 2208985600,
+    "checkpoint_key": "VLM2VEC_V2",
+    "revision": "e39ff079b8275ef876d3656da8c0bddbff3c4dde",
+    "recipe": "gb",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "peft": "0.15.2",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "4.52.3"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "B06",
+    "name": "Meta PE-Core-G14-448",
+    "group": "large",
+    "loaded_parameters": 2419266561,
+    "checkpoint_key": "meta-pe-g14",
+    "revision": "a6046680086f67d1f24d4b465a240de0578dfc0b",
+    "recipe": "near",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.float32"
+    ]
+  },
+  {
+    "id": "B07",
+    "name": "Qwen3-VL-Embedding-8B",
+    "group": "large",
+    "loaded_parameters": 8144793840,
+    "checkpoint_key": "qwen8",
+    "revision": "2c4565515e0f265c6511776e7193b22c0968ddc7",
+    "recipe": "native",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.17.0"
+    },
+    "parameter_dtypes": [
+      "torch.bfloat16"
+    ]
+  },
+  {
+    "id": "B08",
+    "name": "RzenEmbed-v2-7B",
+    "group": "large",
+    "loaded_parameters": 8291375616,
+    "checkpoint_key": "rzen",
+    "revision": "ea95c339008f9639420fcb33ba2ba606ea94be78",
+    "recipe": "native",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "4.51.3"
+    },
+    "parameter_dtypes": [
+      "torch.bfloat16"
+    ]
+  },
+  {
+    "id": "B09",
+    "name": "WeMM-Embedding-4B",
+    "group": "large",
+    "loaded_parameters": 5173725696,
+    "checkpoint_key": "wemm4",
+    "revision": "41a4fafdd26252ddff05c025413af7e61e26f08e",
+    "recipe": "native",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "peft": "0.21.2",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "sentence-transformers": "6.1.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.19.0"
+    },
+    "parameter_dtypes": [
+      "torch.bfloat16"
+    ]
+  },
+  {
+    "id": "B10",
+    "name": "Ovis-Omni-Embedding-3B（完整Thinker）",
+    "group": "large",
+    "loaded_parameters": 4703464448,
+    "checkpoint_key": "ovis-omni3",
+    "revision": "9726d1ad56420a07ba745aafaf5d7030963cda4e",
+    "recipe": "native",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "peft": "0.21.2",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "sentence-transformers": "6.1.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "5.19.0"
+    },
+    "parameter_dtypes": [
+      "torch.bfloat16"
+    ]
+  },
+  {
+    "id": "B11",
+    "name": "UniME-V2 Qwen2-VL-2B 向量版",
+    "group": "large",
+    "loaded_parameters": 2208985600,
+    "checkpoint_key": "unime2",
+    "revision": "29f0ce56e052985452a5fbe379760038badcecab",
+    "recipe": "native",
+    "packages": {
+      "numpy": "2.2.6",
+      "open_clip_torch": "3.3.0",
+      "pillow": "12.3.0",
+      "qwen-vl-utils": "0.0.14",
+      "safetensors": "0.8.0",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "transformers": "4.51.3"
+    },
+    "parameter_dtypes": [
+      "torch.bfloat16"
+    ]
+  }
+]

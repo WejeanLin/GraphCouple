@@ -1,0 +1,16 @@
+pair_id,pair_key,model_a_id,model_a_name,model_b_id,model_b_name,old_pair_id,old_ab_reversed
+P01,S09__S16,S16,FG-CLIP2 Large,S09,EmbeddingGemma 2 历史图文配置,P01,False
+P02,S08__S16,S16,FG-CLIP2 Large,S08,FG-CLIP2 Base,P02,False
+P03,S14__S16,S16,FG-CLIP2 Large,S14,Meta PE-Core-L14-336,P03,False
+P04,S02__S16,S16,FG-CLIP2 Large,S02,Apple MobileCLIP2-S2 OpenCLIP,P04,False
+P05,S07__S16,S16,FG-CLIP2 Large,S07,Chinese-CLIP ViT-B/16,P05,False
+P06,S08__S09,S09,EmbeddingGemma 2 历史图文配置,S08,FG-CLIP2 Base,P06,False
+P07,S09__S14,S09,EmbeddingGemma 2 历史图文配置,S14,Meta PE-Core-L14-336,P07,False
+P08,S02__S09,S09,EmbeddingGemma 2 历史图文配置,S02,Apple MobileCLIP2-S2 OpenCLIP,P08,False
+P09,S07__S09,S09,EmbeddingGemma 2 历史图文配置,S07,Chinese-CLIP ViT-B/16,P09,False
+P10,S08__S14,S14,Meta PE-Core-L14-336,S08,FG-CLIP2 Base,P10,True
+P11,S02__S14,S14,Meta PE-Core-L14-336,S02,Apple MobileCLIP2-S2 OpenCLIP,P13,False
+P12,S07__S14,S14,Meta PE-Core-L14-336,S07,Chinese-CLIP ViT-B/16,P14,False
+P13,S02__S08,S08,FG-CLIP2 Base,S02,Apple MobileCLIP2-S2 OpenCLIP,P11,False
+P14,S07__S08,S08,FG-CLIP2 Base,S07,Chinese-CLIP ViT-B/16,P12,False
+P15,S02__S07,S02,Apple MobileCLIP2-S2 OpenCLIP,S07,Chinese-CLIP ViT-B/16,P15,False

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphcouple"
+version = "0.1.0"
+description = "R07-GT reference implementation and paper reproduction utilities"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3"]
+authors = [{name = "GraphCouple contributors"}]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Scientific/Engineering"]
+
+[project.optional-dependencies]
+smoke = ["open_clip_torch==3.3.0", "Pillow>=10", "huggingface_hub>=0.25", "transformers>=4.48,<6"]
+
+[project.scripts]
+graphcouple-reproduce = "reproduce.reproduction:main"
+graphcouple-check = "reproduce.reproduction:check_main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["graphcouple*", "reproduce*"]
